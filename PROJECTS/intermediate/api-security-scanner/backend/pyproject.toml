@@ -27,7 +27,7 @@ dependencies = [
     "aiohttp==3.13.3",
     # Settings management
     "pydantic==2.12.5",
-    "pydantic-settings==2.12.0",
+    "pydantic-settings==2.14.2",
     "python-dotenv==1.2.1",
     # Utilities
     "email-validator==2.3.0",
